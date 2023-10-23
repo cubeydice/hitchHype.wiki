@@ -3,7 +3,7 @@
 ## Table of Contents
 
 * [1. Users](#1-users)
-* [2. Trips](#2-trips)
+* [2. Trips](#2-drivers-license)
 
 # 1. Users
 
@@ -17,3 +17,5 @@ bio|String|
 profilePic|String|
 driversLicense|String
 phone|String
+
+# 2. Drivers License
