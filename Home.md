@@ -4,8 +4,4 @@ Welcome to the hitchHype wiki!
 
 # hitchHype design docs
 * feature list
-* schema
-* sample state
-* frontend routes
-* backend routes
 * wireframes
