@@ -1,6 +1,6 @@
 Welcome to the hitchHype wiki!
 
-# [live hitchHype](www.github.com/cubeydice/hitchHype)
+# [live hitchHype](https://hitchhype-55a7592c34bc.herokuapp.com/)
 
 # hitchHype design docs
 * feature list
