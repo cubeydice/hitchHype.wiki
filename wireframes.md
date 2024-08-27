@@ -2,8 +2,8 @@
 
 ## Table of Contents
 1. [Public Pages](#public-pages)
-2. [](#)
-3. [](#)
+2. [Session Forms](#session-forms)
+3. [Account Pages](#account-pages)
 
 
 ![https://www.figma.com/file/uBVXZcTwirUssoVAGZnUDe/hitchHype?type=whiteboard&node-id=0%3A1&t=4QpHRW4RVlEbzCPx-1](https://i.imgur.com/v3tZsqk.png)
